@@ -1,0 +1,5 @@
+# Librerias que usa el proyecto (Python 3.13)
+streamlit==1.67.0   # para hacer la pagina web (pestanas, formularios, tablas y el dibujo de la red)
+pandas==3.0.5       # para leer el resultado del JOIN de SQLite como tabla y mostrarlo en la pagina
+flake8==7.4.1       # para revisar que el codigo cumpla con el estilo PEP 8
+# sqlite3 no se instala, ya viene incluido con Python
